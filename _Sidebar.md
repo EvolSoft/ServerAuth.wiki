@@ -1,5 +1,5 @@
 **ServerAuth**
-- [Requirements]()
+- [Requirements](/ServerAuth-Requirements)
 - [Installation]()
 - [Commands & permissions]()
 - [API docs for developers]()
