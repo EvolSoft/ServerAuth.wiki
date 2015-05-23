@@ -1,5 +1,5 @@
 **ServerAuth**
-- [Requirements](/ServerAuth-Requirements)
+- [Requirements](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Requirements)
 - [Installation]()
 - [Commands & permissions]()
 - [API docs for developers]()
