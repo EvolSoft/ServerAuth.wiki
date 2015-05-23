@@ -38,3 +38,4 @@ $config["db_database"] = "serverauth";
 $config["db_table_prefix"] = "srvauth_";
 ?>
 ```
+# Video Tutorial
