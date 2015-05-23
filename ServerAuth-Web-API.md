@@ -1,7 +1,7 @@
 # Basic Tutorial
 **In this tutorial you will check if a ServerAuth account exists**
-*1. Create example.php file in your Web Server directory*
-*2. Add ServerAuthWebAPI.php file in the same directory*
+*1. Create example.php file in your Web Server directory*<br>
+*2. Add ServerAuthWebAPI.php file in the same directory*<br>
 *3. Now add this code in example.php*
 ```php
 <?php
