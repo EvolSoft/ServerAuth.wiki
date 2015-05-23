@@ -1,3 +1,5 @@
+# Installation
+
 1. Make sure that PocketMine-MP isn't running otherwise close it
 2. Put ServerAuth phar plugin on your PocketMine-MP server plugins directory
 3. Run PocketMine-MP
