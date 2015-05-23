@@ -9,9 +9,9 @@
 
 ## Permissions
 
-- <dd><b>[OP]</b><i><b> serverauth.*</b> - ServerAuth commands permissions.</i></dd>
-- <dd><b>[OP]</b><i><b>serverauth.info</b> - Allows to read info about ServerAuth.</i></dd>
-- <dd><b>[OP]</b><i><b>serverauth.reload</b> - Allows to reload ServerAuth.</i></dd>
+- <dd><b>[OP] </b><i><b>serverauth.*</b> - ServerAuth commands permissions.</i></dd>
+- <dd><b>[OP] </b><i><b>serverauth.info</b> - Allows to read info about ServerAuth.</i></dd>
+- <dd><b>[OP] </b><i><b>serverauth.reload</b> - Allows to reload ServerAuth.</i></dd>
 - <dd><i><b>serverauth.register</b> - Allows registering an account.</i></dd>
 - <dd><i><b>serverauth.login</b> - Allows logging into an account.</i></dd>
 - <dd><i><b>serverauth.changepassword</b> - Allows changing account password.</i></dd>
