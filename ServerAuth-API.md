@@ -1,1 +1,1 @@
-# ServerAuth API
+# ServerAuth API Functions
