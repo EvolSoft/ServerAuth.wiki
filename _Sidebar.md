@@ -8,7 +8,6 @@
 
 **ServerAuth Web API**
 - [API docs for developers](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Web-API)
-- [Example script]()
 
 **ServerAuthAccountManager**
 - [Requirements](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Account-Manager-Requirements)
