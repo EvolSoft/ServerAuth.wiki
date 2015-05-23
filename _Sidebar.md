@@ -1,3 +1,5 @@
+[Wiki Homepage](https://github.com/EvolSoft/ServerAuth/wiki/)
+
 **ServerAuth**
 - [Requirements](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Requirements)
 - [Installation](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Installation)
