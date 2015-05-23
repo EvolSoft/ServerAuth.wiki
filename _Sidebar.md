@@ -12,5 +12,5 @@
 
 **ServerAuthAccountManager**
 - [Requirements](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Account-Manager-Requirements)
-- [Installation]()
+- [Installation](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Account-Manager-Installation)
 - [Usage]()
