@@ -11,6 +11,6 @@
 - [Example script]()
 
 **ServerAuthAccountManager**
-- [Requirements]()
+- [Requirements](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Account-Manager-Requirements)
 - [Installation]()
 - [Usage]()
