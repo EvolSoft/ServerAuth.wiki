@@ -10,7 +10,7 @@ include 'ServerAuthWebAPI.php';
 //Player to check
 $player = "Steve";
 //Initialize a ServerAuthWebAPI instance (put your ServerAuth MySQL data)
-$api = new ServerAuthWebAPI("host", 3306, "username", "", "serverauth", "srvauth_");
+$api = new ServerAuthWebAPI("host", 3306, "username", "password", "serverauth", "srvauth_");
 var_dump($api->isPlayerRegistered($player));
 ?>
 ```
