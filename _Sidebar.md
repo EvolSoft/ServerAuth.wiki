@@ -5,8 +5,8 @@
 - [API docs for developers]()
 
 **ServerAuth Web API**
-- [API docs]()
-- [Example]()
+- [API docs for developers]()
+- [Example script]()
 
 **ServerAuthAccountManager**
 - [Requirements]()
