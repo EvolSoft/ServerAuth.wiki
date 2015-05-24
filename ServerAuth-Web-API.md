@@ -1,3 +1,8 @@
+# Table of Contents
+- [Basic Tutorial](#basic-tutorial)
+- [ServerAuth Web API Constants](#serverauth-web-api-constants)
+- [ServerAuth Web API Functions](#serverauth-web-api-functions)
+
 # Basic Tutorial
 **In this tutorial you will check if a ServerAuth account exists**
 
@@ -15,4 +20,8 @@ $api = new ServerAuthWebAPI("host", 3306, "username", "password", "serverauth", 
 var_dump($api->isPlayerRegistered($player));
 ?>
 ```
+
+# ServerAuth Web API Constants
+
+
 # ServerAuth Web API Functions
