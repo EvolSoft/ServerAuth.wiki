@@ -48,3 +48,26 @@ MySQL error<br>
 4
 
 # ServerAuth Web API Functions
+
+### ServerAuth Web API construct:
+```php
+function __construct($host, $port, $username, $password, $database, $table_prefix)
+```
+**Parameters:**<br>
+*$host* MySQL database host<br>
+*$port* MySQL database port (default 3306)<br>
+*$username* MySQL database username<br>
+*$password* MySQL database password<br>
+*$database* MySQL ServerAuth database<br>
+*$table_prefix* ServerAuth MySQL database table prefix<br>
+**Description:**<br>
+Initialize a new ServerAuth Web API instance<br>
+
+### Get Status:
+```php
+int getStatus()
+```
+**Description:**<br>
+Initialize a new ServerAuth Web API instance<br>
+**Return:**<br>
+*int* SUCCESS, ERR_OUTDATED_WEBAPI, ERR_OUTDATED_PLUGIN or ERR_MYSQL<br>
