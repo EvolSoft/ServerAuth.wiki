@@ -1,3 +1,9 @@
+# Table of Contents
+- [Basic Tutorial](#basic-tutorial)
+- [ServerAuth API Events](#serverauth-api-events)
+- [ServerAuth API Constants](#serverauth-api-constants)
+- [ServerAuth API Functions](#serverauth-api-functions)
+
 # Basic Tutorial
 
 *1. Define the plugin dependency in plugin.yml (you can check if ServerAuth is installed in different ways):*
