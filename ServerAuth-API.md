@@ -144,3 +144,78 @@ Get event player.<br>
 The event player
 
 # ServerAuth API Functions
+
+### Get Version:
+```php
+string getVersion()
+```
+**Description:**<br>
+Get ServerAuth plugin version<br>
+**Return:**<br>
+plugin version
+
+### Get API Version:
+```php
+string getAPIVersion()
+```
+**Description:**<br>
+Get the ServerAuth API version.<br>
+**Return:**<br>
+plugin API version
+
+### Get Database:
+```php
+mysqli|boolean getDatabase()
+```
+**Description:**<br>
+Get ServerAuth MySQLi instance.<br>
+**Return:**<br>
+*mysqli* on success
+*false* on MySQL connection failure
+
+### Get Database Configuration:
+```php
+array getDatabaseConfig()
+```
+**Description:**<br>
+Get ServerAuth MySQL configuration array.<br>
+**Return:**<br>
+*array*
+
+### Get Data Provider:
+```php
+boolean getDataProvider()
+```
+**Description:**<br>
+Get ServerAuth data provider.<br>
+**Return:**<br>
+*true* if ServerAuth is using MySQL<br>
+*false* if ServerAuth is using YAML config
+
+### Check if register messages are enabled:
+```php
+boolean areRegisterMessagesEnabled()
+```
+**Description:**<br>
+Check if register messages are enabled.<br>
+**Return:**<br>
+*boolean*
+
+### Enable\Disable login messages:
+```php
+function areRegisterMessagesEnabled()
+```
+**Description:**<br>
+Check if register messages are enabled.<br>
+**Return:**<br>
+*boolean*
+
+### Check if login messages are enabled:
+```php
+boolean areLoginMessagesEnabled()
+```
+**Description:**<br>
+Check if login messages are enabled.<br>
+**Return:**<br>
+*boolean*
+
