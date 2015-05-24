@@ -2,6 +2,7 @@
 - [Installation](#installation)
 - [Configuration](#configuration)
 - [Video Tutorial](#video-tutorial)
+
 # Installation
 
 1. Make sure that PocketMine-MP isn't running otherwise close it
