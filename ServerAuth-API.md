@@ -42,6 +42,105 @@ public function onRegister(ServerAuthRegisterEvent $event){
 ServerAuth::getAPI()->api_function();
 ```
 # ServerAuth API Events
+
+### ServerAuthAuthenticateEvent:
+
+This event is handled when a player log into his account.
+
+Event functions are:
+
+###### Get Player:
+
+```php
+Player getPlayer()
+```
+**Description:**<br>
+Get event player.<br>
+**Return:**<br>
+The event player
+
+### ServerAuthDeauthenticateEvent:
+
+This event is handled when a player log out from his account.
+
+Event functions are:
+
+###### Get Player:
+
+```php
+Player getPlayer()
+```
+**Description:**<br>
+Get event player.<br>
+**Return:**<br>
+The event player
+
+### ServerAuthPasswordChangeEvent:
+
+This event is handled when a player changes his account password.
+
+Event functions are:
+
+###### Get Player:
+
+```php
+Player getPlayer()
+```
+**Description:**<br>
+Get event player.<br>
+**Return:**<br>
+The event player
+
+###### Get Password:
+
+```php
+string getPassword()
+```
+**Description:**<br>
+Get the new password.<br>
+**Return:**<br>
+The new password
+
+### ServerAuthRegisterEvent:
+
+This event is handled when a player registers an account.
+
+Event functions are:
+
+###### Get Player:
+
+```php
+Player getPlayer()
+```
+**Description:**<br>
+Get event player.<br>
+**Return:**<br>
+The event player
+
+###### Get Password:
+
+```php
+string getPassword()
+```
+**Description:**<br>
+Get password (it can be hashed or not).<br>
+**Return:**<br>
+The password
+
+### ServerAuthUnregisterEvent:
+
+This event is handled when a player unregisters his account.
+
+Event functions are:
+
+###### Get Player:
+
+```php
+Player getPlayer()
+```
+**Description:**<br>
+Get event player.<br>
+**Return:**<br>
+The event player
+
 # ServerAuth API Functions
-
-
