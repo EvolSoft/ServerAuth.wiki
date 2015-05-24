@@ -1,3 +1,8 @@
+# Table of Contents
+- [Installation](#installation)
+- [Configuration](#configuration)
+- [Video Tutorial](#video-tutorial)
+
 # Installation
 
 1. Put ServerAuth Account Manager in your Web Server directory
