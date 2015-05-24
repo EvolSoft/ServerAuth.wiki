@@ -1,4 +1,8 @@
-## Commands
+# Table of Contents
+- [Commands](#commands)
+- [Permissions](#permissions)
+
+# Commands
 
 ***/serverauth*** *- ServerAuth commands (aliases: [sa, sauth, auth])*<br>
 ***/register*** *- Allows registering an account (aliases: [reg])*<br>
@@ -7,7 +11,7 @@
 ***/unregister*** *- Allows unregistering an account*<br>
 ***/logout*** *- Allows to do the log out*
 
-## Permissions
+# Permissions
 
 - <dd><b>[OP] </b><i><b>serverauth.*</b> - ServerAuth commands permissions.</i></dd>
 - <dd><b>[OP] </b><i><b>serverauth.info</b> - Allows to read info about ServerAuth.</i></dd>
