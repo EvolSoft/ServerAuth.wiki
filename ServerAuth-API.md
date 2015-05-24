@@ -143,6 +143,68 @@ Get event player.<br>
 **Return:**<br>
 The event player
 
+# ServerAuth API constants
+
+### ERR_USER_NOT_REGISTERED
+**Description:**<br>
+User not registered<br>
+**Value:**<br>
+0
+
+### SUCCESS
+**Description:**<br>
+Success<br>
+**Value:**<br>
+1
+
+### ERR_WRONG_PASSWORD
+**Description:**<br>
+Wrong password error<br>
+**Value:**<br>
+2
+
+### ERR_USER_NOT_AUTHENTICATED
+**Description:**<br>
+User not authenticated error<br>
+**Value:**<br>
+3
+
+### ERR_USER_ALREADY_AUTHENTICATED
+**Description:**<br>
+User already authenticated error<br>
+**Value:**<br>
+4
+
+### ERR_USER_ALREADY_REGISTERED
+**Description:**<br>
+User already registered error<br>
+**Value:**<br>
+5
+
+### ERR_PASSWORD_TOO_SHORT
+**Description:**<br>
+Password too short error<br>
+**Value:**<br>
+6
+
+### ERR_PASSWORD_TOO_LONG
+**Description:**<br>
+Password too long error<br>
+**Value:**<br>
+7
+
+### ERR_MAX_IP_REACHED
+**Description:**<br>
+Max number of same IPs reached error<br>
+**Value:**<br>
+8
+
+### ERR_GENERIC
+**Description:**<br>
+A generic error<br>
+**Value:**<br>
+9
+
 # ServerAuth API Functions
 
 ### Get Version:
@@ -201,14 +263,14 @@ Check if register messages are enabled.<br>
 **Return:**<br>
 *boolean*
 
-### Enable\Disable login messages:
+### Enable\Disable register messages:
 ```php
-function areRegisterMessagesEnabled()
+function enableRegisterMessages($bool)
 ```
+**Parameters:**<br>
+*$bool* true to enable them or false to disable them<br>
 **Description:**<br>
-Check if register messages are enabled.<br>
-**Return:**<br>
-*boolean*
+Enable\Disable register messages<br>
 
 ### Check if login messages are enabled:
 ```php
@@ -219,3 +281,13 @@ Check if login messages are enabled.<br>
 **Return:**<br>
 *boolean*
 
+### Enable\Disable login messages:
+```php
+function enableLoginMessages($bool)
+```
+**Parameters:**<br>
+*$bool* true to enable them or false to disable them<br>
+**Description:**<br>
+Enable\Disable login messages<br>
+
+### Get Player data
