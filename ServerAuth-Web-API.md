@@ -23,5 +23,28 @@ var_dump($api->isPlayerRegistered($player));
 
 # ServerAuth Web API Constants
 
+### SUCCESS
+**Description:**<br>
+Success<br>
+**Value:**<br>
+1
+
+### ERR_OUTDATED_WEBAPI
+**Description:**<br>
+Outdated ServerAuthWebAPI error<br>
+**Value:**<br>
+2
+
+### ERR_OUTDATED_PLUGIN
+**Description:**<br>
+Outdated ServerAuth plugin error<br>
+**Value:**<br>
+3
+
+### ERR_MYSQL
+**Description:**<br>
+MySQL error<br>
+**Value:**<br>
+4
 
 # ServerAuth Web API Functions
