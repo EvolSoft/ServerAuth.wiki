@@ -273,10 +273,10 @@ Check if register messages are enabled.<br>
 ```php
 function enableRegisterMessages($bool)
 ```
-**Parameters:**<br>
-*$bool* true to enable them or false to disable them<br>
 **Description:**<br>
 Enable\Disable register messages<br>
+**Parameters:**<br>
+*$bool* true to enable them or false to disable them<br>
 
 ### Check if login messages are enabled:
 ```php
@@ -291,9 +291,9 @@ Check if login messages are enabled.<br>
 ```php
 function enableLoginMessages($bool)
 ```
-**Parameters:**<br>
-*$bool* true to enable them or false to disable them<br>
 **Description:**<br>
 Enable\Disable login messages<br>
+**Parameters:**<br>
+*$bool* true to enable them or false to disable them<br>
 
 ### Get Player data
