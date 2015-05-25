@@ -9,8 +9,6 @@
 2. Open config.php file and configure ServerAuth Account Manager
 3. Go to admin.php page from your browser and configure your Admin account
 
-***NOTE: "session.cache_limiter" must be set to "public" in php.ini file otherwise the Account Manager may not work correctly***
-
 # Configuration
 
 ```php
