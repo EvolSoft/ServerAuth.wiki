@@ -53,6 +53,8 @@ MySQL error<br>
 ```php
 function __construct($host, $port, $username, $password, $database, $table_prefix)
 ```
+**Description:**<br>
+Initialize a new ServerAuth Web API instance<br>
 **Parameters:**<br>
 *$host* MySQL database host<br>
 *$port* MySQL database port (default 3306)<br>
@@ -60,14 +62,172 @@ function __construct($host, $port, $username, $password, $database, $table_prefi
 *$password* MySQL database password<br>
 *$database* MySQL ServerAuth database<br>
 *$table_prefix* ServerAuth MySQL database table prefix<br>
-**Description:**<br>
-Initialize a new ServerAuth Web API instance<br>
 
 ### Get Status:
 ```php
 int getStatus()
 ```
 **Description:**<br>
-Initialize a new ServerAuth Web API instance<br>
+Initialize a new ServerAuth Web API instance.<br>
 **Return:**<br>
-*int* SUCCESS, ERR_OUTDATED_WEBAPI, ERR_OUTDATED_PLUGIN or ERR_MYSQL<br>
+*SUCCESS*, *ERR_OUTDATED_WEBAPI*, *ERR_OUTDATED_PLUGIN* or *ERR_MYSQL*<br>
+
+### Get ServerAuth plugin version:
+```php
+string|int getVersion()
+```
+**Description:**<br>
+Get ServerAuth plugin version.<br>
+**Return:**<br>
+The current version *string* on *SUCCESS*, otherwise the current status<br>
+
+### Get ServerAuth plugin API version:
+```php
+string|int getAPIVersion()
+```
+**Description:**<br>
+Get ServerAuth plugin version.<br>
+**Return:**<br>
+The current API version *string* on *SUCCESS*, otherwise the current status<br>
+
+### Get ServerAuthWebAPI API version:
+```php
+string getWebAPIVersion()
+```
+**Description:**<br>
+Get ServerAuthWebAPI version<br>
+**Return:**<br>
+The current ServerAuthWebAPI version *string*.<br>
+
+### Get ServerAuth Password Hash:
+```php
+string getPasswordHash()
+```
+**Description:**<br>
+Get ServerAuth Password Hash.<br>
+**Return:**<br>
+*string*<br>
+
+### Get MySQL host:
+```php
+string getHost()
+```
+**Description:**<br>
+Get MySQL host.<br>
+**Return:**<br>
+*string*<br>
+
+### Get MySQL port:
+```php
+int getPort()
+```
+**Description:**<br>
+Get MySQL port.<br>
+**Return:**<br>
+*int*<br>
+
+### Get MySQL username:
+```php
+string getUsername()
+```
+**Description:**<br>
+Get MySQL username.<br>
+**Return:**<br>
+*string*<br>
+
+### Get MySQL password:
+```php
+string getPassword()
+```
+**Description:**<br>
+Get MySQL password.<br>
+**Return:**<br>
+*string*<br>
+
+### Get MySQL ServerAuth database name:
+```php
+string getDatabaseName()
+```
+**Description:**<br>
+Get MySQL ServerAuth database name.<br>
+**Return:**<br>
+*string*<br>
+
+### Get MySQL ServerAuth table prefix:
+```php
+string getTablePrefix()
+```
+**Description:**<br>
+Get MySQL ServerAuth table prefix<br>
+**Return:**<br>
+*string*<br>
+
+### Get Database:
+```php
+mysqli|boolean getDatabase()
+```
+**Description:**<br>
+Get ServerAuth MySQLi instance.<br>
+**Return:**<br>
+*mysqli* on success<br>
+*false* on MySQL connection failure
+
+### Check if a player is registered to ServerAuth:
+```php
+boolean|int isPlayerRegistered($player)
+```
+**Description:**<br>
+Check if a player is registered to ServerAuth.<br>
+**Parameters:**<br>
+*$player* the player name<br>
+**Return:**<br>
+*true* or *false* on *SUCCESS*, otherwise the current status
+
+### Get player data:
+```php
+array|int getPlayerData($player)
+```
+**Description:**<br>
+Get player data.<br>
+**Parameters:**<br>
+*$player* the player name<br>
+**Return:**<br>
+The *array* of player data on *SUCCESS*, otherwise the current status
+
+### Register a player to ServerAuth:
+```php
+int|boolean registerPlayer($player, $password, $ip, $firstlogin, $lastlogin)
+```
+**Description:**<br>
+Register a player to ServerAuth.<br>
+**Parameters:**<br>
+*$player* The player name
+*$password* The player password
+*$ip* The player IP
+*$firstlogin* (UNIX timestamp) The player first login
+*$lastlogin* (UNIX timestamp) The player last login
+**Return:**<br>
+*true* on *SUCCESS* or *false* if the player is already registered, otherwise the current status
+
+### Unregister a player:
+```php
+int|boolean unregisterPlayer($player)
+```
+**Description:**<br>
+Unregister a player from ServerAuth.<br>
+**Parameters:**<br>
+*$player* the player name<br>
+**Return:**<br>
+*true* on *SUCCESS* or *false* if the player is not registered, otherwise the current status
+
+### Change player password:
+```php
+int|boolean changePlayerPassword($player, $new_password)
+```
+**Description:**<br>
+Change player password.<br>
+**Parameters:**<br>
+*$player* the player name<br>
+*$new_password* the new password<br>
+**Return:**<br>
+*true* on *SUCCESS* or *false* if the player is not registered, otherwise the current status
