@@ -238,7 +238,7 @@ mysqli|boolean getDatabase()
 **Description:**<br>
 Get ServerAuth MySQLi instance.<br>
 **Return:**<br>
-*mysqli* on success
+*mysqli* on success<br>
 *false* on MySQL connection failure
 
 ### Get Database Configuration:
