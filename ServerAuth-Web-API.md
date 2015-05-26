@@ -179,7 +179,7 @@ boolean|int isPlayerRegistered($player)
 **Description:**<br>
 Check if a player is registered to ServerAuth.<br>
 **Parameters:**<br>
-*$player* the player name<br>
+*$player* The player name<br>
 **Return:**<br>
 *true* or *false* on *SUCCESS*, otherwise the current status
 
@@ -190,7 +190,7 @@ array|int getPlayerData($player)
 **Description:**<br>
 Get player data.<br>
 **Parameters:**<br>
-*$player* the player name<br>
+*$player* The player name<br>
 **Return:**<br>
 The *array* of player data on *SUCCESS*, otherwise the current status
 
@@ -216,7 +216,7 @@ int|boolean unregisterPlayer($player)
 **Description:**<br>
 Unregister a player from ServerAuth.<br>
 **Parameters:**<br>
-*$player* the player name<br>
+*$player* The player name<br>
 **Return:**<br>
 *true* on *SUCCESS* or *false* if the player is not registered, otherwise the current status
 
@@ -227,7 +227,7 @@ int|boolean changePlayerPassword($player, $new_password)
 **Description:**<br>
 Change player password.<br>
 **Parameters:**<br>
-*$player* the player name<br>
-*$new_password* the new password<br>
+*$player* The player name<br>
+*$new_password* The new password<br>
 **Return:**<br>
 *true* on *SUCCESS* or *false* if the player is not registered, otherwise the current status
