@@ -365,7 +365,7 @@ boolean|int registerPlayer(Player $player, $password)
 **Description:**<br>
 Register a player to ServerAuth.<br>
 **Parameters:**<br>
-*$player* The player name<br>
+*$player* The player instance<br>
 *$password* The password<br>
 **Return:**<br>
 *true* on *SUCCESS*, otherwise the current error<br>
@@ -375,20 +375,44 @@ Register a player to ServerAuth.<br>
 boolean|int unregisterPlayer(Player $player)
 ```
 **Description:**<br>
-Check if a player is registered.<br>
+Unregister a player.<br>
 **Parameters:**<br>
-*$player* The player name<br>
+*$player* The player instance<br>
 **Return:**<br>
 *true* or *false* on *SUCCESS* or *false* if the player is not registered, otherwise the current error<br>
 
-### Register a player to ServerAuth:
+### Authenticate a player:
 ```php
-boolean|int registerPlayer(Player $player, $password)
+boolean|int authenticatePlayer(Player $player, $password, $hash = true)
 ```
 **Description:**<br>
-Register a player to ServerAuth.<br>
+Authenticate a player.<br>
 **Parameters:**<br>
-*$player* The player name<br>
+*$player* The player instance<br>
 *$password* The password<br>
+*$hash* *true* to hash the password<br>
 **Return:**<br>
 *true* on *SUCCESS*, otherwise the current error<br>
+
+### Deauthenticate a player:
+```php
+boolean|int deauthenticatePlayer(Player $player)
+```
+**Description:**<br>
+Deauthenticate a player.<br>
+**Parameters:**<br>
+*$player* The player instance<br>
+**Return:**<br>
+*true* on *SUCCESS*, otherwise the current error<br>
+
+### Change player password:
+```php
+int|boolean changePlayerPassword(Player $player, $new_password)
+```
+**Description:**<br>
+Change player password.<br>
+**Parameters:**<br>
+*$player* The player instance<br>
+*$new_password* The new password<br>
+**Return:**<br>
+*true* on *SUCCESS* or *false* if the player is not registered, otherwise the current status<br>
