@@ -274,7 +274,7 @@ Check if register messages are enabled.<br>
 function enableRegisterMessages($bool)
 ```
 **Description:**<br>
-Enable\Disable register messages<br>
+Enable\Disable register messages.<br>
 **Parameters:**<br>
 *$bool* true to enable them or false to disable them<br>
 
@@ -292,8 +292,103 @@ Check if login messages are enabled.<br>
 function enableLoginMessages($bool)
 ```
 **Description:**<br>
-Enable\Disable login messages<br>
+Enable\Disable login messages.<br>
 **Parameters:**<br>
 *$bool* true to enable them or false to disable them<br>
 
 ### Get Player data
+```php
+array|int getPlayerData($player)
+```
+**Description:**<br>
+Get player data.<br>
+**Parameters:**<br>
+*$player* The player name<br>
+**Return:**<br>
+The *array* of player data on *SUCCESS*, otherwise the current error<br>
+
+### Get password hash:
+```php
+string getPasswordHash()
+```
+**Description:**<br>
+Get password hash.<br>
+**Return:**<br>
+The password hash algorithm<br>
+
+### Get language data:
+```php
+Config getLanguage($language)
+```
+**Description:**<br>
+Get language data.<br>
+**Parameters:**<br>
+*$language* The language file name<br>
+**Return:**<br>
+A pocketmine\utils\Config instance containing language data<br>
+
+### Get the ServerAuth language specified in config:
+```php
+Config getConfigLanguage()
+```
+**Description:**<br>
+Get the ServerAuth language specified in config.<br>
+**Return:**<br>
+A pocketmine\utils\Config instance containing the current language data<br>
+
+### Check if a player is registered:
+```php
+boolean|int isPlayerRegistered($player)
+```
+**Description:**<br>
+Check if a player is registered.<br>
+**Parameters:**<br>
+*$player* The player name<br>
+**Return:**<br>
+*true* or *false* on *SUCCESS*, otherwise the current error<br>
+
+### Check if a player is authenticated:
+```php
+boolean isPlayerRegistered(Player $player)
+```
+**Description:**<br>
+Check if a player is authenticated.<br>
+**Parameters:**<br>
+*$player* The player instance<br>
+**Return:**<br>
+*boolean*<br>
+
+### Register a player to ServerAuth:
+```php
+boolean|int registerPlayer(Player $player, $password)
+```
+**Description:**<br>
+Register a player to ServerAuth.<br>
+**Parameters:**<br>
+*$player* The player name<br>
+*$password* The password<br>
+**Return:**<br>
+*true* on *SUCCESS*, otherwise the current error<br>
+
+### Unregister a player:
+```php
+boolean|int unregisterPlayer(Player $player)
+```
+**Description:**<br>
+Check if a player is registered.<br>
+**Parameters:**<br>
+*$player* The player name<br>
+**Return:**<br>
+*true* or *false* on *SUCCESS* or *false* if the player is not registered, otherwise the current error<br>
+
+### Register a player to ServerAuth:
+```php
+boolean|int registerPlayer(Player $player, $password)
+```
+**Description:**<br>
+Register a player to ServerAuth.<br>
+**Parameters:**<br>
+*$player* The player name<br>
+*$password* The password<br>
+**Return:**<br>
+*true* on *SUCCESS*, otherwise the current error<br>
