@@ -9,7 +9,7 @@
 **ServerAuth Web API**
 - [API docs for developers](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Web-API)
 
-**ServerAuthAccountManager**
+**ServerAuth Account Manager**
 - [Requirements](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Account-Manager-Requirements)
 - [Installation](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Account-Manager-Installation)
 - [Usage](https://github.com/EvolSoft/ServerAuth/wiki/ServerAuth-Account-Manager-Usage)
