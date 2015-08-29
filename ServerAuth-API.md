@@ -349,7 +349,7 @@ Check if a player is registered.<br>
 
 ### Check if a player is authenticated:
 ```php
-boolean isPlayerRegistered(Player $player)
+boolean isPlayerAuthenticated(Player $player)
 ```
 **Description:**<br>
 Check if a player is authenticated.<br>
